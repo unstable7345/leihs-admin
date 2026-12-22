@@ -240,9 +240,8 @@
         :value (or (:usage_rules @data*) "")
         :onChange #(swap! data* assoc :usage_rules (-> % .-target .-value presence))}]
       [:> Form.Text {:className "text-muted"}
-       "Shown in a dialog that everyone has to accept before using borrow. "
+       "Shown in a dialog that everyone has to accept each time they open borrow. "
        "Lines starting with • or - become a list, the line before a list its heading. "
-       "Any change to the text asks everyone to accept it again. "
        "If left empty then nothing is shown."]]]]
 
    [:> Row
