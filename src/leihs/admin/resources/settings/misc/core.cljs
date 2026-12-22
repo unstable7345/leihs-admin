@@ -232,6 +232,21 @@
 
    [:> Row
     [:> Col
+     [:> Form.Group {:id "usage_rules"}
+      [:> Form.Label "Borrow: Usage Rules"]
+      [:textarea.form-control
+       {:id "usage_rules"
+        :rows 10
+        :value (or (:usage_rules @data*) "")
+        :onChange #(swap! data* assoc :usage_rules (-> % .-target .-value presence))}]
+      [:> Form.Text {:className "text-muted"}
+       "Shown in a dialog that everyone has to accept before using borrow. "
+       "Lines starting with • or - become a list, the line before a list its heading. "
+       "Any change to the text asks everyone to accept it again. "
+       "If left empty then nothing is shown."]]]]
+
+   [:> Row
+    [:> Col
      [:> Form.Group {:id "home_page_image_url"}
       [:> Form.Label "Homepage Image"]
       [:input.form-control

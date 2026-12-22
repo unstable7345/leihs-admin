@@ -36,6 +36,9 @@
      [row "Lending Terms Acceptance required for Order" :lending_terms_acceptance_required_for_order @core/data*]
      [row "Lending Terms URL" :lending_terms_url @core/data*]
      [row "Show Contact Details on Customer Order" :show_contact_details_on_customer_order @core/data*]
+     [:tr.usage-rules
+      [:td [:strong "Borrow: Usage Rules"] [:small " (usage_rules)"]]
+      [:td.usage-rules {:style {:white-space "pre-line"}} (:usage_rules @core/data*)]]
      [row "Home Page Image URL" :home_page_image_url @core/data*]]}])
 
 (defn debug-component []
