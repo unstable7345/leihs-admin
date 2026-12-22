@@ -242,6 +242,9 @@
       [:> Form.Text {:className "text-muted"}
        "Shown in a dialog that everyone has to accept each time they open borrow. "
        "Lines starting with • or - become a list, the line before a list its heading. "
+       "For several languages, start each one with a line like "
+       [:code "[es]"] ", " [:code "[ca]"] " or " [:code "[en]"]
+       ": everyone sees their own, else the English or the first one. "
        "If left empty then nothing is shown."]]]]
 
    [:> Row
